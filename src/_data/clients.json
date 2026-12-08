@@ -470,6 +470,50 @@
         "https://img.shields.io/github/stars/griffinsoftware/certsage",
         "https://img.shields.io/github/last-commit/griffinsoftware/certsage"
       ]
+    },
+    {
+      "title": "SSLense",
+      "website": "https://sslense.com/",
+      "summary": "Free, open-source desktop app, command line and Windows service for IIS certificates.",
+      "description": "SSLense issues and renews certificates for IIS sites from Let's Encrypt or any ACME CA, binds them, and checks over HTTPS that the site really serves the new certificate, restoring the previous binding if it does not. It also tracks bought certificates, with reminders before they expire.",
+      "docs": "https://docs.sslense.com/",
+      "source": "https://github.com/panchalvimaldev/sslense",
+      "community": "https://github.com/panchalvimaldev/sslense/discussions",
+      "categories": [
+        "ui",
+        "desktop",
+        "cli"
+      ],
+      "tech": [
+        ".net",
+        "c#"
+      ],
+      "os": [
+        "windows"
+      ],
+      "features": [
+        "http-01",
+        "dns-01",
+        "multi-ca",
+        "acme-ari",
+        "acme-profiles",
+        "ipaddress"
+      ],
+      "pros": [
+        "Built for IIS: SNI and Central Certificate Store bindings, with an HTTPS check after every change and automatic rollback if the new certificate is not served.",
+        "DNS validation through Cloudflare, Route 53, Azure DNS, Google Cloud DNS, DigitalOcean, Hetzner, acme-dns or a PowerShell script.",
+        "Deployment steps for Remote Desktop, SQL Server, IIS FTP, HTTP.sys endpoints, PFX/PEM export and scripts.",
+        "Also tracks certificates bought without ACME, with expiry reminders by email, Teams, Slack and others.",
+        "Free and open source (Apache-2.0), including commercial use."
+      ],
+      "cons": [
+        "Windows only.",
+        "New project (2026) with a small community so far."
+      ],
+      "badges": [
+        "https://img.shields.io/github/stars/panchalvimaldev/sslense",
+        "https://img.shields.io/github/last-commit/panchalvimaldev/sslense"
+      ]
     }
   ]
 }
